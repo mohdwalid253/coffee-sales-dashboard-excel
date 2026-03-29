@@ -50,7 +50,7 @@ The project uses a single Excel workbook with multiple sheets:
 ## 📊 Dashboard Preview
 
 <p align="center">
-  <img src="dashboard/dashboard.png" alt="Coffee Sales Dashboard" width="800"/>
+  <img src="dashboard/dashboard.jpg" alt="Coffee Sales Dashboard" width="800"/>
 </p>
 
 ---
